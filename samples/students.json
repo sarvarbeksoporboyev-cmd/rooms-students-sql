@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Alice",
+    "birthday": "2002-03-01",
+    "sex": "f",
+    "room": 1
+  },
+  {
+    "id": 2,
+    "name": "Bob",
+    "birthday": "2000-09-10",
+    "sex": "m",
+    "room": 1
+  },
+  {
+    "id": 3,
+    "name": "Chris",
+    "birthday": "2010-01-12",
+    "sex": "m",
+    "room": 2
+  }
+]
